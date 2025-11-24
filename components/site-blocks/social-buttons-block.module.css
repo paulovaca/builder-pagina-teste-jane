@@ -1,0 +1,52 @@
+.container {
+  width: 100%;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    transform 0.08s ease,
+    box-shadow 0.18s ease,
+    filter 0.18s ease;
+}
+
+.item:active {
+  transform: translateY(1px);
+}
+
+.iconOnly {
+  padding-left: var(--spacing-sm);
+  padding-right: var(--spacing-sm);
+}
+
+.iconLabel {
+  padding-left: var(--spacing-md);
+  padding-right: var(--spacing-md);
+}
+
+.rounded {
+  border-radius: var(--radius-md);
+}
+
+.circular {
+  border-radius: 999px;
+}
+
+.square {
+  border-radius: 6px;
+}
+
+.icon {
+  display: inline-flex;
+}
