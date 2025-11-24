@@ -3,14 +3,14 @@ import { CraftRenderer } from '@/components/site-runtime/CraftRenderer';
 import nodes from './page-data';
 
 export const metadata: Metadata = {
-  title: 'Pagina Teste',
+  title: 'inicio',
   description: 'Conteúdo criado com Pagina Teste',
   openGraph: {
-    title: 'Pagina Teste',
+    title: 'inicio',
     description: 'Conteúdo criado com Pagina Teste',
   },
   twitter: {
-    title: 'Pagina Teste',
+    title: 'inicio',
     description: 'Conteúdo criado com Pagina Teste',
     card: 'summary',
   },
