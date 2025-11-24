@@ -5,7 +5,7 @@ const nodes: SerializedNodesMap = {
     type: {
       resolvedName: 'Container',
     },
-    nodes: ['node-heading-default', 'UExK5RzWdW', 'Pn1wrItcZ0', 'HoxghRRzuB'],
+    nodes: ['node-heading-default', 'UExK5RzWdW', 'Pn1wrItcZ0', 'LK57nx3ymf', 'HoxghRRzuB'],
     props: {
       id: '',
       gap: 24,
@@ -122,6 +122,48 @@ const nodes: SerializedNodesMap = {
     parent: 'ROOT',
     isCanvas: false,
     displayName: 'Contador regressivo',
+    linkedNodes: {},
+  },
+  LK57nx3ymf: {
+    type: {
+      resolvedName: 'ImageOverlay',
+    },
+    nodes: [],
+    props: {
+      id: '',
+      width: '100%',
+      border: {
+        color: 'var(--color-border)',
+        style: 'none',
+        width: 0,
+      },
+      height: '500px',
+      margin: [0, 0, 0, 0],
+      shadow: 'soft',
+      padding: [32, 32, 32, 32],
+      imageAlt: 'Imagem de fundo',
+      imageSrc:
+        'https://pub-da297c2772894ddb803d91c4dbd610ad.r2.dev/cmhuwrvln0000txygnhcylbgg/25247ca8-0b02-470e-9774-3a7d6a596a2b.png',
+      className: '',
+      minHeight: '1000px',
+      visibleOn: {
+        mobile: true,
+        tablet: true,
+        desktop: true,
+      },
+      background: 'var(--color-bg-surface)',
+      borderRadius: 16,
+      overlayColor: 'var(--color-bg-strong)',
+      overlayOpacity: 45,
+      contentMaxWidth: '720px',
+      contentVerticalAlign: 'center',
+      contentHorizontalAlign: 'center',
+    },
+    custom: {},
+    hidden: false,
+    parent: 'ROOT',
+    isCanvas: true,
+    displayName: 'Imagem com Sobreposição',
     linkedNodes: {},
   },
   Pn1wrItcZ0: {
